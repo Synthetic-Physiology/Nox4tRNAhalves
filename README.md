@@ -4,7 +4,7 @@ Code for the paper on Nox4 overexpression, tRNA halves (tiRNAs) and codon decodi
 
 ## Folders
 
-- `Figures/` holds one Jupyter notebook per figure panel. The 12 tables the notebooks plot from are on Zenodo (DOI to be added). Put them into `Figures/`, next to the notebooks; each notebook then runs on its own. This is the quickest way to check or restyle a figure.
+- `Figures/` holds one Jupyter notebook per figure panel. The 12 tables the notebooks plot from are on Zenodo, https://doi.org/10.5281/zenodo.25686018. Put them into `Figures/`, next to the notebooks; each notebook then runs on its own. This is the quickest way to check or restyle a figure.
 - `Analyses/` holds the Python scripts that make those tables from the processed Ribo-seq and RNA-seq data, including the per-codon fits of the decoding rates. File names follow `NameOfAnalysis_NNN.py`. The number NNN links a script to its tables (`..._NNN.csv`) and to the panels it feeds (`..._NNNa.ipynb`, `..._NNNb.ipynb`, …).
 - `Pipeline/` holds the read processing: download, adapter trimming, removal of rRNA and tRNA reads, footprint alignment, P-site assignment, RNA-seq quantification and differential expression. See `Pipeline/README.md`.
 
@@ -37,7 +37,7 @@ Figure numbers refer to manuscript version V05 and may change before publication
 
 ## Running
 
-Download the 12 tables from Zenodo (DOI to be added) into `Figures/`. The notebooks were tested with Python 3.13 and the package versions in `requirements.txt`:
+Download the 12 tables from Zenodo (https://doi.org/10.5281/zenodo.25686018) into `Figures/`. The notebooks were tested with Python 3.13 and the package versions in `requirements.txt`:
 
 ```
 pip install -r requirements.txt
@@ -51,7 +51,7 @@ The scripts in `Analyses/` and `Pipeline/` read the raw and processed data, whic
 
 ## Data
 
-- Source tables of all figure panels: Zenodo, DOI to be added.
+- Source tables of all figure panels: Zenodo, https://doi.org/10.5281/zenodo.25686018.
 - U251, 5 Gy irradiation: GEO GSE141013 (Choudhary et al. 2020).
 - HeLa, 60 µM H₂O₂: GEO GSE113171 (Rendleman et al. 2018).
 - HEK293 with Nox4 overexpression: to be deposited; the accession will be added here.
