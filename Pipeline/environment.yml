@@ -1,0 +1,26 @@
+name: riborna
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - salmon                # RNA-seq quantification
+  - fastp                 # adapter/quality trimming + QC
+  - fastqc
+  - multiqc
+  - sra-tools             # prefetch/fasterq-dump fallback for downloads
+  - star                  # Ribo-seq footprint alignment (genome)
+  - bowtie2               # rRNA/tRNA contaminant depletion
+  - cutadapt              # Ribo-seq adapter trimming (monosome linker)
+  - samtools
+  - subread               # featureCounts for CDS counts (Ribo-seq)
+  - snakemake-minimal     # resumable workflow orchestration
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - pip
+  - pip:
+      - pydeseq2          # DESeq2-equivalent DE in Python (no R needed)
+# Note: on the PC the existing WSL micromamba env `ks2059` already carries
+# salmon + fastp + pydeseq2 and can be reused for the RNA arm.
+# R alternative (optional, if you prefer DESeq2/riboWaltz in R):
+#   r-base, bioconductor-deseq2, bioconductor-ribowaltz, bioconductor-deltate

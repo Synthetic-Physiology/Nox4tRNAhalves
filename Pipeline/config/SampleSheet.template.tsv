@@ -1,0 +1,11 @@
+run	accession	assay	condition	timepoint	replicate	batch	fastq_ftp
+# One row per sequencing run. Tab-separated. Lines starting with # are ignored.
+# assay      = rnaseq | riboseq
+# condition  = the biology to contrast (e.g. control | irradiated ; control | Nox4)
+# timepoint  = for timecourses (e.g. T0/T1/T24); use "." if not applicable
+# replicate  = biological replicate number
+# batch      = collection date / pairing key for a blocked (paired) design; "." if none
+# fastq_ftp  = ENA fastq_ftp field (mate1;mate2); leave blank to resolve from the accession
+# Example (GSE141013, U251 RNA-seq):
+SRR10533435	GSE141013	rnaseq	control	T0	1	.	ftp.sra.ebi.ac.uk/vol1/fastq/SRR105/035/SRR10533435/SRR10533435_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR105/035/SRR10533435/SRR10533435_2.fastq.gz
+SRR10533437	GSE141013	rnaseq	irradiated	T24	1	.	ftp.sra.ebi.ac.uk/vol1/fastq/SRR105/037/SRR10533437/SRR10533437_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR105/037/SRR10533437/SRR10533437_2.fastq.gz

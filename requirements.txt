@@ -1,0 +1,10 @@
+numpy==2.3.5
+pandas==2.3.3
+matplotlib==3.10.6
+scipy==1.17.0
+statsmodels==0.14.6
+pydeseq2==0.5.4
+numba==0.63.1
+nbformat==5.10.4
+nbconvert==7.16.6
+jupyter
