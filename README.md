@@ -18,22 +18,22 @@ Code for the paper on Nox4 overexpression, tRNA halves (tiRNAs) and codon decodi
 | Figure 4 | Nox4RedoxDpiEffect_201a, _201b |
 | Figure 5 | Paper1FigurePanels_187e |
 | Figure 6 | Paper1FigurePanels_187g, _187h; StressMarkersThreeTreatments_202a |
-| Figure S1 | TrnaFragmentsHelaH2o2_181c, _181d |
-| Figure S2 | TrnaNucleasesThreeTreatments_189c |
-| Figure S3 | SplitBoxCodonsThreeTreatments294_199a, _199b |
-| Figure S4 | Paper1SupplementPanels_188e; DecodingAndEnzymesThreeTreatments_200e |
-| Figure S5 | Paper1SupplementPanels_188f, _188g |
-| Figure S6 | QueuosineCodonEnding_204a, _204b |
-| Figure S7 | CollidedShareByLength_203a, _203b |
-| Figure S8 | Paper1FigurePanels_187i |
-| Figure S9 | Paper1SupplementPanels_188h |
-| Figure S10 | TrnaFragmentsThreeTreatments_186i, _186e |
-| Figure S11 | Paper1SupplementPanels_188a |
-| Figure S12 | TrnaFragmentsThreeTreatments_186g, _186f |
-| Figure S13 | Paper1SupplementPanels_188b, _188c |
-| Figure S14 | Paper1SupplementPanels_188d |
+| Figure S1 | Paper1SupplementPanels_188h |
+| Figure S2 | TrnaFragmentsThreeTreatments_186i, _186e |
+| Figure S3 | Paper1SupplementPanels_188a |
+| Figure S4 | TrnaFragmentsThreeTreatments_186g, _186f |
+| Figure S5 | Paper1SupplementPanels_188b, _188c |
+| Figure S6 | Paper1SupplementPanels_188d |
+| Figure S7 | Paper1FigurePanels_187i |
+| Figure S8 | TrnaFragmentsHelaH2o2_181c, _181d |
+| Figure S9 | TrnaNucleasesThreeTreatments_189c |
+| Figure S10 | Paper1SupplementPanels_188e; DecodingAndEnzymesThreeTreatments_200e |
+| Figure S11 | SplitBoxCodonsThreeTreatments294_199a, _199b |
+| Figure S12 | Paper1SupplementPanels_188f, _188g |
+| Figure S13 | QueuosineCodonEnding_204a, _204b |
+| Figure S14 | CollidedShareByLength_203a, _203b |
 
-Figure numbers refer to manuscript version V05 and may change before publication.
+Figure numbers refer to the manuscript as submitted to Antioxidants. Some notebooks and tables carry "Paper1" in their names; this is the internal project name, kept because the tables on Zenodo have the same names.
 
 ## Running
 
@@ -58,7 +58,7 @@ The scripts in `Analyses/` and `Pipeline/` read the raw and processed data, whic
 
 ## Per-codon fits
 
-The decoding rate of every codon was fitted per mRNA profile with a stochastic simulation of ribosome traffic (`RandomSetBothCellLines_128Hek293Fit.py` for HEK293 and U251, `HelaPerCodonFit_199Fit.py` for HeLa). The simulation itself comes from riboPy by Falk Herwig (commit 35fc526, 9 July 2026), which is not included here. The HeLa fits ran on the Trillium cluster of the Digital Research Alliance of Canada.
+The decoding rate of every codon was fitted per mRNA profile with a stochastic simulation of ribosome traffic (`RandomSetBothCellLines_128Hek293Fit.py` for HEK293 and U251, `HelaPerCodonFit_199Fit.py` for HeLa). The simulation itself comes from trident-ribo by Falk Herwig (formerly riboPy; Zenodo DOI [to be added]), which is not included here. The scripts load it under its former name riboPy. The HeLa values in the figures come from the 294 of 300 mRNAs whose fits were complete at submission. The trident-ribo fits were computed on the Trillium supercomputer of the Digital Research Alliance of Canada, operated by SciNet at the University of Toronto.
 
 ## Licence and use of AI
 
